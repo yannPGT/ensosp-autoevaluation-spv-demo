@@ -9,8 +9,8 @@
   document.addEventListener('DOMContentLoaded', () => {
     const link = document.createElement('a');
     link.href = new URL('fiches/', location.href).href;
-    link.textContent = '13 fiches fictives � d�monstration';
-    link.setAttribute('aria-label', 'Ouvrir les 13 fiches fictives de d�monstration');
+    link.textContent = '13 fiches fictives · démonstration';
+    link.setAttribute('aria-label', 'Ouvrir les 13 fiches fictives de démonstration');
     Object.assign(link.style, {
       position: 'fixed', right: '16px', bottom: '16px', zIndex: '10000',
       padding: '12px 16px', borderRadius: '12px', background: '#172858',
@@ -34,10 +34,10 @@
               borderRadius: '12px', background: '#f2faf9'
             });
             const title = document.createElement('h3');
-            title.textContent = '13 fiches fictives � D-02';
+            title.textContent = '13 fiches fictives · D-02';
             panel.append(title);
             const note = document.createElement('p');
-            note.textContent = 'Catalogue de d�monstration ind�pendant des enregistrements simul�s ci-dessous. Documents sans valeur p�dagogique ou institutionnelle.';
+            note.textContent = 'Catalogue de démonstration indépendant des enregistrements simulés ci-dessous. Documents sans valeur pédagogique ou institutionnelle.';
             panel.append(note);
             const list = document.createElement('div');
             Object.assign(list.style, {
@@ -48,7 +48,7 @@
               item.href = new URL(entry.pdf, location.href).href;
               item.target = '_blank';
               item.rel = 'noopener';
-              item.textContent = `Fiche ${String(entry.numero).padStart(2, '0')} � ${entry.titre}`;
+              item.textContent = `Fiche ${String(entry.numero).padStart(2, '0')} · ${entry.titre}`;
               Object.assign(item.style, {
                 display: 'block', padding: '9px', background: 'white',
                 border: '1px solid #c7d9dc', borderRadius: '6px', color: '#172858'
