@@ -30,6 +30,9 @@ jobs:
           ref: def9c952252d8d0b97b4ff588395982d3015fafd
           path: source
 
+      - name: Apply validated SPM demo signature
+        run: python demo/scripts/prepare_branding.py demo source
+
       - uses: actions/configure-pages@v5
       - uses: pnpm/action-setup@v4
         with:
